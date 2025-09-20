@@ -4,6 +4,8 @@ pipeline {
         stage('list dir') {
             steps {
                 sh 'ls -la'
+                sh 'javac /Users/assar/Desktop/todos-list/mavenApp/SimpleMavenApp/src/main/java/com/example/hello/App.java'
+                sh 'java /Users/assar/Desktop/todos-list/mavenApp/SimpleMavenApp/src/main/java/com/example/hello/App.java'
             }
         }
     }
